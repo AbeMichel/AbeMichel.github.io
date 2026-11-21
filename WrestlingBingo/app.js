@@ -68,14 +68,19 @@ function Refresh() {
 
     Shuffle(possibleBingoItems);
     
-    for (let i = 0; i < Math.min(possibleBingoItems.length, 24); i++) {
+    for (let i = 0; i < Math.min(possibleBingoItems.length, cells.length); i++) {
         let chosen = possibleBingoItems[i];
-        if (neutralItems.findIndex(chosen) !== -1 && Math.random() < 0.25) {
-            chosen += Math.random() < 0.5 ? ' (Left Side)' : '(Right Side)';
+        if (neutralItems.includes(chosen) && Math.random() < 0.25) {
+            chosen += Math.random() < 0.5 ? ' (Left Side)' : ' (Right Side)';
         }
         cells[i].innerHTML = chosen;
+        cells[i].classList.remove('selected');
     }
 
+}
+
+function Clear() {
+    cells.forEach(c => c.classList.remove('selected'));
 }
 
 cells.forEach(btn => {
@@ -85,5 +90,6 @@ cells.forEach(btn => {
 });
 
 document.getElementById("refresh-btn")?.addEventListener('click', Refresh)
+document.getElementById("clear-btn")?.addEventListener('click', Clear)
 
 Refresh();
