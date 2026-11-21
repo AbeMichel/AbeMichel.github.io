@@ -1,3 +1,4 @@
+
 let neutral = true;
 let bottom = false;
 let top = false;
@@ -10,7 +11,6 @@ function Shuffle(a) {
         const j = Math.floor(Math.random() * (i + 1));
         [a[i], a[j]] = [a[j], a[i]];
     }
-
 }
 
 function Refresh() {
@@ -76,7 +76,6 @@ function Refresh() {
         cells[i].innerHTML = chosen;
         cells[i].classList.remove('selected');
     }
-
 }
 
 function Clear() {

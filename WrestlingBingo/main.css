@@ -24,6 +24,7 @@ body {
 
 * {
     color: var(--jet-black);
+    box-sizing: border-box;
 }
 
 .content {
@@ -51,7 +52,7 @@ h1 {
     display: grid;
     grid-template: repeat(5, 1fr) / repeat(5, 1fr);
 
-    width: 100%;
+    width: min(100%, 100dvh);
     aspect-ratio: 1;
 
     /* border-bottom: 2px solid var(--jet-black);
@@ -82,10 +83,16 @@ h1 {
 
     cursor: pointer;
     user-select: none;
+
+    font-size: clamp(0.7rem, 2.6vw, 0.95rem);
+    line-height: 1.15;
+    word-break: normal;
+    overflow-wrap: break-word;
+    hyphens: auto;
 }
 
 .bingo-cell.free-space {
-    font-size: 2rem;
+    font-size: clamp(1.2rem, 5vw, 0.95rem);
     font-weight: bolder;
 }
 
