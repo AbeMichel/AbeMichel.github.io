@@ -25,6 +25,12 @@ function Refresh() {
         "Olympic Head Lock",
         "Lat Drop",
         "Arm Spin",
+        "Fireman's Carry",
+        "Dresser Dump",
+        "Throw By",
+        "Knee Pick",
+        "Snatch Single",
+        "Blast Double",
         "Inside Trip",
         "Outside Trip",
         "Foot Sweep",
@@ -63,7 +69,11 @@ function Refresh() {
     Shuffle(possibleBingoItems);
     
     for (let i = 0; i < Math.min(possibleBingoItems.length, 24); i++) {
-        cells[i].innerHTML = possibleBingoItems[i];
+        let chosen = possibleBingoItems[i];
+        if (neutralItems.findIndex(chosen) !== -1 && Math.random() < 0.25) {
+            chosen += Math.random() < 0.5 ? ' (Left Side)' : '(Right Side)';
+        }
+        cells[i].innerHTML = chosen;
     }
 
 }
