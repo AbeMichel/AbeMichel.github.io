@@ -1,0 +1,1 @@
+import{c as e,n,r,t}from"./jsx-runtime-BYOsQSl-.js";var i=e(r(),1),a=n(),o=t();a.createRoot(document.getElementById(`root`)).render(o.jsx(i.StrictMode,{children:o.jsx(function(){return o.jsx(o.Fragment,{})},{})}));
