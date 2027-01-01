@@ -1,1 +1,0 @@
-import{a,d as e,i,n,o,t}from"./Notifications-D2yXuPgb.js";var r=e(o(),1),s=a(),c=i();s.createRoot(document.getElementById(`root`)).render(c.jsx(r.StrictMode,{children:c.jsx(function(){return c.jsx(t,{children:c.jsx(n,{})})},{})}));
